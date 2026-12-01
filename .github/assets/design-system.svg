@@ -1,0 +1,118 @@
+<svg width="1200" height="220" viewBox="0 0 1200 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Financy Design System — Cores, Paletas de Categorias e Tipografia">
+  <!-- Card Surface -->
+  <rect x="0.75" y="0.75" width="1198.5" height="218.5" rx="15.5" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="32" y="34" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" letter-spacing="1.3" fill="#1F6F43">FINANCY DESIGN SYSTEM</text>
+  <text x="206" y="34" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="500" fill="#6B7280">·  Tokens de Marca, Feedback &amp; Categorias</text>
+  <text x="1168" y="34" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="500" fill="#6B7280">Tailwind CSS v4  ·  Inter</text>
+  <line x1="32" y1="48" x2="1168" y2="48" stroke="#E5E7EB" stroke-width="1"/>
+
+  <!-- SECTION 1: Brand & Feedback -->
+  <text x="32" y="72" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="700" letter-spacing="1" fill="#6B7280">BRAND &amp; FEEDBACK</text>
+
+  <!-- Brand Dark -->
+  <rect x="32" y="88" width="30" height="30" rx="8" fill="#124B2B"/>
+  <text x="70" y="100" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#111827">Brand Dark</text>
+  <text x="70" y="114" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="500" fill="#6B7280">#124B2B</text>
+
+  <!-- Brand Base -->
+  <rect x="162" y="88" width="30" height="30" rx="8" fill="#1F6F43"/>
+  <text x="200" y="100" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#111827">Brand Base</text>
+  <text x="200" y="114" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="500" fill="#6B7280">#1F6F43</text>
+
+  <!-- Success -->
+  <rect x="32" y="138" width="30" height="30" rx="8" fill="#19AD70"/>
+  <text x="70" y="150" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#111827">Success</text>
+  <text x="70" y="164" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="500" fill="#6B7280">#19AD70</text>
+
+  <!-- Danger -->
+  <rect x="162" y="138" width="30" height="30" rx="8" fill="#EF4444"/>
+  <text x="200" y="150" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#111827">Danger</text>
+  <text x="200" y="164" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="500" fill="#6B7280">#EF4444</text>
+
+  <!-- Divider 1 -->
+  <line x1="292" y1="64" x2="292" y2="196" stroke="#E5E7EB" stroke-width="1"/>
+
+  <!-- SECTION 2: Escala Neutra -->
+  <text x="312" y="72" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="700" letter-spacing="1" fill="#6B7280">ESCALA NEUTRA</text>
+
+  <!-- Gray 800 -->
+  <rect x="312" y="88" width="26" height="26" rx="7" fill="#111827"/>
+  <text x="346" y="99" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#111827">Gray 800 · Text</text>
+  <text x="346" y="112" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="500" fill="#6B7280">#111827</text>
+
+  <!-- Gray 500 -->
+  <rect x="312" y="126" width="26" height="26" rx="7" fill="#6B7280"/>
+  <text x="346" y="137" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#111827">Gray 500 · Muted</text>
+  <text x="346" y="150" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="500" fill="#6B7280">#6B7280</text>
+
+  <!-- Gray 100 -->
+  <rect x="312" y="164" width="26" height="26" rx="7" fill="#F8F9FA" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="346" y="175" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#111827">Gray 100 · Surface</text>
+  <text x="346" y="188" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="500" fill="#6B7280">#F8F9FA</text>
+
+  <!-- Divider 2 -->
+  <line x1="484" y1="64" x2="484" y2="196" stroke="#E5E7EB" stroke-width="1"/>
+
+  <!-- SECTION 3: 7 Paletas de Categorias -->
+  <text x="506" y="72" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="700" letter-spacing="1" fill="#6B7280">7 PALETAS DE CATEGORIAS (SWATCH BASE + PILL LIGHT)</text>
+
+  <!-- Row 1: Green, Blue, Purple, Pink -->
+  <!-- Green -->
+  <rect x="506" y="88" width="98" height="26" rx="13" fill="#E0FAE9"/>
+  <circle cx="520" cy="101" r="5.5" fill="#16A34A"/>
+  <text x="532" y="105" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#15803D">Green</text>
+  <text x="510" y="128" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" font-weight="500" fill="#6B7280">#16A34A · #E0FAE9</text>
+
+  <!-- Blue -->
+  <rect x="622" y="88" width="98" height="26" rx="13" fill="#DBEAFE"/>
+  <circle cx="636" cy="101" r="5.5" fill="#2563EB"/>
+  <text x="648" y="105" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#1D4ED8">Blue</text>
+  <text x="626" y="128" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" font-weight="500" fill="#6B7280">#2563EB · #DBEAFE</text>
+
+  <!-- Purple -->
+  <rect x="738" y="88" width="98" height="26" rx="13" fill="#F3E8FF"/>
+  <circle cx="752" cy="101" r="5.5" fill="#9333EA"/>
+  <text x="764" y="105" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#7E22CE">Purple</text>
+  <text x="742" y="128" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" font-weight="500" fill="#6B7280">#9333EA · #F3E8FF</text>
+
+  <!-- Pink -->
+  <rect x="854" y="88" width="98" height="26" rx="13" fill="#FCE7F3"/>
+  <circle cx="868" cy="101" r="5.5" fill="#DB2777"/>
+  <text x="880" y="105" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#BE185D">Pink</text>
+  <text x="858" y="128" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" font-weight="500" fill="#6B7280">#DB2777 · #FCE7F3</text>
+
+  <!-- Row 2: Red, Orange, Yellow -->
+  <!-- Red -->
+  <rect x="506" y="144" width="98" height="26" rx="13" fill="#FEE2E2"/>
+  <circle cx="520" cy="157" r="5.5" fill="#DC2626"/>
+  <text x="532" y="161" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#B91C1C">Red</text>
+  <text x="510" y="184" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" font-weight="500" fill="#6B7280">#DC2626 · #FEE2E2</text>
+
+  <!-- Orange -->
+  <rect x="622" y="144" width="98" height="26" rx="13" fill="#FFEDD5"/>
+  <circle cx="636" cy="157" r="5.5" fill="#EA580C"/>
+  <text x="648" y="161" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#C2410C">Orange</text>
+  <text x="626" y="184" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" font-weight="500" fill="#6B7280">#EA580C · #FFEDD5</text>
+
+  <!-- Yellow -->
+  <rect x="738" y="144" width="98" height="26" rx="13" fill="#F7F3CA"/>
+  <circle cx="752" cy="157" r="5.5" fill="#CA8A04"/>
+  <text x="764" y="161" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#A16207">Yellow</text>
+  <text x="742" y="184" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" font-weight="500" fill="#6B7280">#CA8A04 · #F7F3CA</text>
+
+  <!-- Divider 3 -->
+  <line x1="972" y1="64" x2="972" y2="196" stroke="#E5E7EB" stroke-width="1"/>
+
+  <!-- SECTION 4: Tipografia -->
+  <text x="992" y="72" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="700" letter-spacing="1" fill="#6B7280">TIPOGRAFIA</text>
+
+  <text x="992" y="128" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="40" font-weight="700" letter-spacing="-1" fill="#111827">Aa</text>
+  <text x="1054" y="106" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" fill="#1F6F43">Inter</text>
+  <text x="1054" y="124" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="500" fill="#6B7280">400 · 500 · 600 · 700</text>
+
+  <rect x="992" y="142" width="176" height="48" rx="8" fill="#F8F9FA" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="1004" y="164" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#111827">R$ 12.847,32</text>
+  <text x="1004" y="180" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" font-weight="500" fill="#6B7280">ui-sans-serif · system-ui</text>
+</svg>
